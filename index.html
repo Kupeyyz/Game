@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Shooter Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Game Shooter</h1>
+        <div class="score-board">
+            <p>Skor: <span id="score">0</span></p>
+        </div>
+        <canvas id="gameCanvas" width="1024" height="768"></canvas>
+        <div class="controls">
+            <p>Kontrol:</p>
+            <p>← → : Gerak kiri/kanan</p>
+            <p>↑ ↓ : Gerak atas/bawah</p>
+            <p>SPACE : Tembak</p>
+            <p class="info">Musuh akan respawn setelah 3 detik!</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
